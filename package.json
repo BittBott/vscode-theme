@@ -10,6 +10,13 @@
   "categories": ["Themes"],
   "keywords": ["theme", "dark", "autumn", "warm", "gruvbox", "color-theme"],
   "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bittbott/vscode-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bittbott/vscode-theme/issues"
+  },
   "galleryBanner": { "color": "#1d2021", "theme": "dark" },
   "contributes": {
     "themes": [

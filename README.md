@@ -31,7 +31,7 @@ rebuild, done.
 ## Contributing
 
 Found a badly-colored token? That's the most valuable bug report this project can get —
-and usually a one-line fix. See `CONTRIBUTING.md` in the repository for the 3-item bug
+and usually a one-line fix. See [CONTRIBUTING.md](CONTRIBUTING.md) for the 3-item bug
 report format (snippet, screenshot, scope-inspector output) and the dev-loop setup if
 you'd like to fix it yourself.
 
