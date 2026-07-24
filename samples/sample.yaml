@@ -1,0 +1,15 @@
+# deployment seasons
+defaults: &defaults
+  region: us-east-1
+  retries: 3
+
+autumn:
+  <<: *defaults
+  theme: "bittbott"
+  months: [september, october, november]
+  enabled: true
+  ratio: 0.75
+
+winter:
+  <<: *defaults
+  enabled: false

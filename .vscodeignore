@@ -1,0 +1,17 @@
+.vscode/**
+.claude/**
+src/**
+samples/**
+scripts/**
+docs/**
+node_modules/**
+tsconfig.json
+pnpm-lock.yaml
+.gitignore
+*.vsix
+AGENTS.md
+CLAUDE.md
+NOTES.md
+TODO.md
+CONTRIBUTING.md
+.github/**

@@ -1,0 +1,25 @@
+@use "sass:color";
+
+$rust: #d65d0e;
+$bark: #3c3836;
+$radius: 0.5rem;
+
+@mixin leaf-card($bg: $bark) {
+  background: color.adjust($bg, $lightness: -5%);
+  border-radius: $radius;
+}
+
+.leaf-pile {
+  @include leaf-card($rust);
+  display: grid;
+  gap: 8px 12px;
+
+  &:hover > .leaf#stem::after {
+    color: rgba(254, 128, 25, 0.9);
+    transform: rotate(12deg);
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}

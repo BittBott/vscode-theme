@@ -1,0 +1,10 @@
+# forecast
+title = "autumn"
+
+[wind]
+speed_kph = 12.5
+gusty = true
+
+[[leaf]]
+color = "russet"
+mass = 0.65

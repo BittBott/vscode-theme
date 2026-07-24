@@ -1,0 +1,12 @@
+{
+  "name": "bittbott",
+  "leaves": 42,
+  "crisp": true,
+  "palette": {
+    "orange": "#fe8019",
+    "depths": {
+      "level3": [1, 2, 3],
+      "empty": null
+    }
+  }
+}
