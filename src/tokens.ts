@@ -43,6 +43,23 @@ export const tokenColors: TokenRule[] = [
     settings: { foreground: syntax.constant },
   },
   {
+    name: 'Booleans — true',
+    scope: 'constant.language.boolean.true',
+    settings: { foreground: syntax.booleanTrue, fontStyle: 'bold' },
+  },
+  {
+    name: 'Booleans — false',
+    scope: 'constant.language.boolean.false',
+    settings: { foreground: syntax.booleanFalse, fontStyle: 'bold' },
+  },
+  {
+    // JSON scopes true/false/null as one token; YAML and Rust don't split
+    // true from false either. They all take the "true" treatment.
+    name: 'Booleans grammars cannot split',
+    scope: ['constant.language.boolean', 'constant.language.bool', 'constant.language.json'],
+    settings: { foreground: syntax.booleanTrue, fontStyle: 'bold' },
+  },
+  {
     name: 'Other constants, enum members',
     scope: ['constant.other', 'variable.other.enummember', 'support.constant'],
     settings: { foreground: syntax.constant },
@@ -76,7 +93,7 @@ export const tokenColors: TokenRule[] = [
       'support.class',
       'support.type',
     ],
-    settings: { foreground: syntax.type },
+    settings: { foreground: syntax.type, fontStyle: 'bold' },
   },
   {
     name: 'Primitive types',
@@ -116,7 +133,9 @@ export const tokenColors: TokenRule[] = [
   {
     name: 'Tags (HTML/JSX/XML)',
     scope: 'entity.name.tag',
-    settings: { foreground: syntax.tag },
+    // settings: { foreground: syntax.tag },
+    settings: { foreground: raw.blue},
+    // settings: { foreground: raw.yellowDim },
   },
   {
     name: 'Tag punctuation (angle brackets)',
@@ -285,7 +304,7 @@ export const tokenColors: TokenRule[] = [
     name: 'JSON keys — depth 2',
     scope:
       'source.json meta.structure.dictionary.json meta.structure.dictionary.json support.type.property-name.json',
-    settings: { foreground: raw.aqua },
+    settings: { foreground: raw.blueDim },
   },
   {
     name: 'JSON keys — depth 3+',

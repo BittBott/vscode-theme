@@ -1,12 +1,29 @@
 {
   "name": "bittbott",
+  "version": "0.1.0",
   "leaves": 42,
   "crisp": true,
+  "raked": false,
+  "compost": null,
+  "temperature": -3.5,
+  "sunlightMinutes": 9.25e2,
+  "motto": "fall \"hard\" — rake\nlater",
   "palette": {
     "orange": "#fe8019",
+    "sequence": ["ochre", "rust", "umber"],
     "depths": {
       "level3": [1, 2, 3],
-      "empty": null
+      "empty": null,
+      "nest": {
+        "level4": true,
+        "deeper": { "level5": "still depth-3+ orange" }
+      }
     }
-  }
+  },
+  "trees": [
+    { "species": "maple", "deciduous": true, "height": 12.7 },
+    { "species": "oak", "deciduous": false, "acorns": 3200 }
+  ],
+  "bare": {},
+  "gusts": []
 }

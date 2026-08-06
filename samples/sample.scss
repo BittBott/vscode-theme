@@ -1,5 +1,13 @@
 @use "sass:color";
 
+:root {
+  --leaf: #f2c94c;
+  --stem: #6b4226;
+  --bark: #3c3836;
+  --rust: #d65d0e;
+  --radius: 0.5rem;
+}
+
 $rust: #d65d0e;
 $bark: #3c3836;
 $radius: 0.5rem;
@@ -7,6 +15,14 @@ $radius: 0.5rem;
 @mixin leaf-card($bg: $bark) {
   background: color.adjust($bg, $lightness: -5%);
   border-radius: $radius;
+}
+
+#grab_a_rake {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  background: color.adjust($bark, $lightness: -5%);
+  border: var(--leaf) 2px solid;
 }
 
 .leaf-pile {

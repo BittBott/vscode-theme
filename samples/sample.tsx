@@ -15,6 +15,10 @@ type Season = 'autumn' | 'winter'
 export function Card({ title, count = 0, children }: CardProps) {
   const [open, setOpen] = useState<boolean>(false)
   const label = `${title} (${count > MAX_LEAVES ? 'many' : count})`
+  const season: Season = count > MAX_LEAVES ? 'winter' : 'autumn'
+  const color = season === 'autumn' ? 'var(--leaf)' : 'var(--bark)'
+  let emoji = season === 'autumn' ? '🍂' : '🌲'
+  const something = true
 
   useEffect(() => {
     if (!open) return
