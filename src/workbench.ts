@@ -11,8 +11,8 @@ export const workbenchColors: Record<string, string> = {
   'selection.background': withAlpha(ui.accent, '40'),
   'textLink.foreground': ui.link,
   'textLink.activeForeground': raw.aqua,
-  'textPreformat.foreground': raw.aqua,
-  'textBlockQuote.background': raw.bg1,
+  'textPreformat.foreground': raw.orchid,
+  'textBlockQuote.background': raw.bg0,
 
   // ── Buttons, inputs, badges ───────────────────────────────────────
   'button.background': raw.orangeDim,
@@ -41,33 +41,44 @@ export const workbenchColors: Record<string, string> = {
   'scrollbarSlider.activeBackground': withAlpha(raw.bg4, 'a0'),
 
   // ── Lists & trees ─────────────────────────────────────────────────
-  'list.activeSelectionBackground': ui.overlay,
+  'list.activeSelectionBackground': ui.listSelection,
   'list.activeSelectionForeground': raw.fg0,
-  'list.inactiveSelectionBackground': raw.bg1,
+  'list.activeSelectionIconForeground': ui.accent,
+  'list.inactiveSelectionBackground': ui.chromeElevated,
   'list.inactiveSelectionForeground': raw.fg2,
-  'list.hoverBackground': raw.bg1,
-  'list.focusBackground': ui.overlay,
+  'list.hoverBackground': ui.listHover,
+  'list.focusBackground': ui.listSelection,
+  'list.focusOutline': ui.accent,
+  'list.dropBackground': withAlpha(raw.orange, '20'),
   'list.highlightForeground': ui.accent,
   'list.errorForeground': ui.error,
   'list.warningForeground': ui.warning,
-  'tree.indentGuidesStroke': raw.bg3,
+  'listFilterWidget.background': ui.chromeElevated,
+  'listFilterWidget.outline': ui.accent,
+  'listFilterWidget.noMatchesOutline': ui.error,
+  'listFilterWidget.shadow': withAlpha(raw.bg0, '80'),
+  'tree.indentGuidesStroke': raw.maple3,
 
   // ── Activity bar ──────────────────────────────────────────────────
-  'activityBar.background': ui.background,
+  'activityBar.background': ui.chrome,
   'activityBar.foreground': ui.foreground,
   'activityBar.inactiveForeground': ui.muted,
-  'activityBar.border': ui.border,
+  // Merged with the sidebar so the two read as one continuous slab.
+  'activityBar.border': ui.chrome,
   'activityBar.activeBorder': ui.accent,
   'activityBarBadge.background': raw.orangeDim,
   'activityBarBadge.foreground': raw.fg0,
 
   // ── Side bar ──────────────────────────────────────────────────────
-  'sideBar.background': ui.surface,
+  'sideBar.background': ui.chrome,
   'sideBar.foreground': raw.fg2,
   'sideBar.border': ui.border,
+  'sideBar.dropBackground': withAlpha(raw.orange, '20'),
+  'sideBarTitle.background': ui.chrome,
   'sideBarTitle.foreground': raw.fg3,
-  'sideBarSectionHeader.background': ui.surface,
+  'sideBarSectionHeader.background': ui.chromeElevated,
   'sideBarSectionHeader.foreground': raw.fg3,
+  'sideBarSectionHeader.border': ui.border,
 
   // ── Editor groups & tabs ──────────────────────────────────────────
   'editorGroup.border': ui.border,
@@ -260,7 +271,7 @@ export const workbenchColors: Record<string, string> = {
   'editorStickyScroll.background': ui.background,
   'editorStickyScroll.shadow': withAlpha(raw.bg0, '80'),
   'editorStickyScrollHover.background': raw.bg1,
-  'sideBarStickyScroll.background': ui.surface,
+  'sideBarStickyScroll.background': ui.chromeElevated,
   'sideBarStickyScroll.shadow': withAlpha(raw.bg0, '80'),
   'panelStickyScroll.background': ui.background,
   'terminalStickyScroll.background': ui.background,

@@ -1,0 +1,50 @@
+/* Autumn storefront — plain-CSS grammar (scopes differ from SCSS) */
+:root {
+  --leaf: #f2c94c;
+  --rust: #d65d0e;
+  --radius: 0.5rem;
+}
+
+body {
+  font: 16px/1.5 "Iowan Old Style", serif;
+  color: color-mix(in oklch, var(--leaf) 60%, white);
+  background: #1c1613;
+}
+
+main > article.stall {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(8px, 2vw, 16px);
+  border-radius: var(--radius, 0.25rem);
+}
+
+#gourd-counter::after {
+  content: " \1F383";
+}
+
+a:hover,
+input[type="radio"]:checked + label {
+  color: rgb(254 128 25 / 0.9);
+  text-decoration-thickness: 0.08em !important;
+}
+
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  .leaf {
+    animation: drift 4s ease-in-out infinite;
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translateY(-4px) rotate(0deg);
+  }
+  to {
+    transform: translateY(4px) rotate(12deg);
+  }
+}
+
+@supports (backdrop-filter: blur(2px)) {
+  .stall {
+    backdrop-filter: blur(2px) saturate(120%);
+  }
+}

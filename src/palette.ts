@@ -6,6 +6,10 @@ export const raw = {
   bg2: '#3c322b', // highlights, borders
   bg3: '#50423a', // selections
   bg4: '#665549', // faint foreground (whitespace, inactive line numbers)
+  maple0: '#2b1916', // ruddy chrome slab (sidebar, activity bar)
+  maple1: '#351d18', // raised chrome band (section headers, sticky scroll)
+  maple2: '#3a2019', // chrome row hover
+  maple3: '#4d2a1e', // chrome row selection, tree guides
   fg0: '#fbf1c7', // brightest text (active selections, bold markup)
   fg1: '#ebdbb2', // main text
   fg2: '#d5c4a1', // secondary text
@@ -24,6 +28,7 @@ export const raw = {
   mint: '#4ade80',
   scarlet: '#ff4d4d',
   lavender: '#b498dd',
+  orchid: '#c08bb8', // dusty mauve-violet
   redDim: '#cc241d',
   greenDim: '#7f8b38',
   yellowDim: '#c9962e',
@@ -53,6 +58,7 @@ export const syntax = {
   variable: raw.fg1,
   parameter: raw.fg2,
   property: raw.blue,
+  cssProperty: raw.blueDim,
   scssVariable: raw.redDim,
   tag: raw.aqua,
   component: raw.yellow,
@@ -69,6 +75,10 @@ export const ui = {
   background: raw.bg0,
   surface: raw.bg1,
   overlay: raw.bg2,
+  chrome: raw.maple0,
+  chromeElevated: raw.maple1,
+  listHover: raw.maple2,
+  listSelection: raw.maple3,
   border: raw.bg2,
   foreground: raw.fg1,
   muted: raw.fg4,

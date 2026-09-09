@@ -1,12 +1,17 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-09-09
 
 - Workbench coverage for newer VS Code surfaces: chat & agent sessions, inline
   chat, command center, quick input, minimap, sticky scroll (Modern UI-ready).
 - Palette shift toward autumn (informed by Dark Autumn Frost and Paddy
   Grizzly/Wolf): warm espresso background ramp, rust keywords, apricot strings,
   antique-gold yellow, olive green, sage aqua, frost blue, driftwood comments.
+- Sidebar and activity bar sit on a ruddy maple slab, set apart from the editor
+  surface: banded section headers, visible hover and selection states, orange
+  focus outlines, autumn-tinted drop targets and tree guides.
+- Inline code and fenced blocks in rendered markdown (chat panels, hovers) take
+  a dusty orchid rather than blue.
 - Boolean literals get their own voice: bold mint `true` / scarlet `false`
   where grammars split the pair (TS/JS/JSX/TSX and friends); JSON, YAML, and
   Rust booleans take the mint treatment as a group.

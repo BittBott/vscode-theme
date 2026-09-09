@@ -3,9 +3,7 @@
 import math
 from typing import ClassVar
 
-
 FALL_MONTHS = ("september", "october", "november")
-
 
 class Leaf:
     """A single fallen leaf."""

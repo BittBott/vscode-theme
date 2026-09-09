@@ -2,7 +2,7 @@
   "name": "bittbott",
   "displayName": "BittBott",
   "description": "A warm, autumn-toned dark theme with first-class token coverage for TypeScript/JSX, CSS/SCSS, Python, and config formats.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "bittbott",
   "type": "module",
   "license": "MIT",

@@ -10,7 +10,7 @@ hand-verified against real code, in both TextMate and semantic-token layers.
 
 ## Screenshots
 
-_Coming with the first release — captured from `samples/`._
+_Coming soon, captured from `samples/`._
 
 ## Install
 

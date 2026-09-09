@@ -167,7 +167,7 @@ export const tokenColors: TokenRule[] = [
   {
     name: 'CSS property names',
     scope: 'support.type.property-name.css',
-    settings: { foreground: syntax.property },
+    settings: { foreground: syntax.cssProperty },
   },
   {
     name: 'CSS property values',
